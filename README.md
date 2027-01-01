@@ -40,6 +40,17 @@ Getting Blink Speech running locally takes only two steps:
 
 Open [http://localhost:3000](http://localhost:3000) in any modern browser with webcam permissions enabled.
 
+### Calibration troubleshooting
+
+If blinks are missed, try one adjustment at a time.
+
+1. Move a light in front of you so both eyes are evenly lit. If you see glare on your glasses, move the light to one side.
+2. Keep your usual posture. Move or tilt the camera to eye level so both eyes are in view, and steady it with a stand if needed.
+3. Follow the five dots on the calibration page and select **Start Session**. The dots advance on a timer, so check in the session whether the app detects a blink.
+
+If the preview is blank, check [camera access](./docs/troubleshooting.md#camera-access-denied).
+If you can see your eyes but blinks still go undetected, see [Blinks Not Detected](./docs/troubleshooting.md#blinks-not-detected).
+
 ---
 
 Key Features**
